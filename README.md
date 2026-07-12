@@ -16,6 +16,10 @@ Or add individual skills:
 npx skills add /path/to/Bellingcat-OSINT-Toolkit/skills/bellingcat-osint
 ```
 
+## How to Use This Collection
+
+Install the full collection with `npx skills add CasualSecurityInc/Bellingcat-OSINT-Toolkit` and select your agent's project scope when prompted (typically `.agents/skills/`). This is the recommended setup for investigations: start with the `bellingcat-osint` navigator, then let it load the relevant category skill as new leads emerge—an image can lead to a location, a person to a company, or a vessel to a conflict event. Install an individual category only when the project has a deliberately narrow scope or strict context constraints; a separate skill finder is not needed for this curated bundle.
+
 ## Structure
 
 This collection uses three-tier progressive disclosure:
