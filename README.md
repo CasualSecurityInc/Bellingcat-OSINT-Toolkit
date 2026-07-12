@@ -1,5 +1,7 @@
 # Bellingcat OSINT Toolkit — Agent Skills
 
+[![skills.sh](https://skills.sh/b/CasualSecurityInc/Bellingcat-OSINT-Toolkit)](https://skills.sh/CasualSecurityInc/Bellingcat-OSINT-Toolkit)
+
 A collection of Agent Skills that provide access to Bellingcat's [Open Source Investigation Toolkit](https://bellingcat.gitbook.io/toolkit/) — 320+ tools across 12 categories.
 
 ## Installation
