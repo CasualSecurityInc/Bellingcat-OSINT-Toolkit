@@ -1,0 +1,55 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "OSINT Entry Point",
+      "description": "Start here \u2014 maps entity types to investigation tools.",
+      "skills": [
+        "bellingcat-osint"
+      ]
+    },
+    {
+      "title": "Geospatial",
+      "description": "Mapping, satellite imagery, street view, and geolocation.",
+      "skills": [
+        "bellingcat-maps-satellites",
+        "bellingcat-geolocation"
+      ]
+    },
+    {
+      "title": "Media Analysis",
+      "description": "Image/video verification, reverse search, metadata, facial recognition.",
+      "skills": [
+        "bellingcat-image-video"
+      ]
+    },
+    {
+      "title": "Social & People",
+      "description": "Social media investigation and people search/OSINT.",
+      "skills": [
+        "bellingcat-social-media",
+        "bellingcat-people"
+      ]
+    },
+    {
+      "title": "Web & Companies",
+      "description": "Website investigation, company registries, financial research.",
+      "skills": [
+        "bellingcat-websites",
+        "bellingcat-companies-finance"
+      ]
+    },
+    {
+      "title": "Specialized",
+      "description": "Conflict, transport, environment, archiving, data analysis.",
+      "skills": [
+        "bellingcat-conflict",
+        "bellingcat-transport",
+        "bellingcat-environment-wildlife",
+        "bellingcat-archiving",
+        "bellingcat-data-analysis"
+      ]
+    }
+  ]
+}
